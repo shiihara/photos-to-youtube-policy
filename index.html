@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photos to YouTube | プライバシーと利用規約</title>
+    <style>
+      :root { color-scheme: light; --ink:#172027; --muted:#5d6b75; --line:#d8e0e5; --green:#0f8b6d; --blue:#2f6fb0; --surface:#fff; --bg:#f5f7f9; }
+      * { box-sizing:border-box; }
+      body { margin:0; background:var(--bg); color:var(--ink); font-family:"Segoe UI",system-ui,sans-serif; line-height:1.7; }
+      main { width:min(900px,calc(100% - 32px)); margin:0 auto; padding:56px 0; }
+      header { border-bottom:4px solid var(--green); padding-bottom:26px; margin-bottom:24px; }
+      .eyebrow { color:var(--muted); font-size:.8rem; font-weight:800; letter-spacing:0; margin:0 0 6px; text-transform:uppercase; }
+      h1 { font-size:clamp(2rem,5vw,3.5rem); line-height:1.05; margin:0; }
+      h2 { font-size:1.3rem; margin:0 0 8px; }
+      .lead { color:var(--muted); font-size:1.05rem; margin:14px 0 0; }
+      article { background:var(--surface); border:1px solid var(--line); border-radius:8px; box-shadow:0 10px 26px rgba(31,44,52,.07); padding:28px; }
+      section + section { border-top:1px solid var(--line); margin-top:24px; padding-top:24px; }
+      p, ul { margin:0; }
+      ul { padding-left:1.25rem; }
+      a { color:var(--blue); font-weight:700; }
+      footer { color:var(--muted); display:flex; gap:14px; justify-content:space-between; padding:22px 2px 0; }
+      @media (max-width:640px) { main { padding:32px 0; } article { padding:20px; } footer { align-items:flex-start; flex-direction:column; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Photos to YouTube</p>
+        <h1>プライバシーと利用規約</h1>
+        <p class="lead">Google Photos またはローカルファイルから、利用者自身の YouTube チャンネルへ動画を登録するローカルデスクトップツールに適用されます。</p>
+      </header>
+
+      <article>
+        <section id="privacy">
+          <h2>プライバシー</h2>
+          <p>Photos to YouTube は利用者の端末上でのみ動作するローカルツールです。利用者が明示的に OAuth 認証・選択した場合に限り、Google Photos Picker の選択結果、動画のファイル名・撮影日時・メディア ID、YouTube への動画登録、公開状態、再生リストの作成・並べ替えに必要な情報を扱います。</p>
+        </section>
+
+        <section>
+          <h2>保存と利用</h2>
+          <p>OAuth トークン、アップロード済み ID、撮影日時、YouTube 動画 ID、再生リスト ID は、重複アップロード防止と撮影日順の並べ替えのため、利用者の端末内にだけ保存されます。動画ファイルはアップロードまたは YouTube Studio 用バッチ作成に必要な期間だけローカルの一時フォルダへ保存されることがあります。</p>
+          <p>取得した Google API データを、広告配信、販売、第三者提供、行動追跡、または AI モデルの学習には使用しません。</p>
+        </section>
+
+        <section>
+          <h2>共有、削除、アクセス取り消し</h2>
+          <p>このツールは利用者のデータを開発者のサーバーへ送信しません。動画を YouTube に登録する場合だけ、利用者が選択した公開状態で YouTube に送信されます。利用者はローカル状態ファイルと一時ダウンロードを削除し、<a href="https://myaccount.google.com/permissions">Google アカウントの接続済みアプリ設定</a>からいつでもアクセスを取り消せます。YouTube に登録した動画と再生リストは YouTube Studio から管理・削除できます。</p>
+          <p>Google による情報の取り扱いについては <a href="https://policies.google.com/privacy">Google プライバシー ポリシー</a>をご確認ください。</p>
+        </section>
+
+        <section id="terms">
+          <h2>利用規約</h2>
+          <p>利用者は自身が所有または必要な権利を有する動画のみを選択し、<a href="https://www.youtube.com/t/terms">YouTube 利用規約</a>、コミュニティ ガイドライン、著作権その他の適用法令を守って利用します。公開状態、タイトル、説明、再生リストの内容は、利用者が YouTube Studio で確認・管理する責任を負います。</p>
+          <p>本ツールは現状有姿で提供されます。ネットワーク障害、Google または YouTube の仕様変更、クォータ制限、ファイルの不備、または利用者の操作による損失について、開発者は責任を負いません。</p>
+        </section>
+      </article>
+
+      <footer>
+        <span>Photos to YouTube</span>
+        <span>Last updated: 2026-07-22</span>
+      </footer>
+    </main>
+  </body>
+</html>
